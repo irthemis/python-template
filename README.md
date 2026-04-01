@@ -4,11 +4,23 @@ Add your project description here.
 
 ## Setup
 
-1. [Use this template](https://github.com/irthemis/python-template/generate) to create a new repository
+### Using GitHub CLI
+
+```bash
+gh repo create my-new-project --template irthemis/python-template --clone
+cd my-new-project
+```
+
+### Using GitHub UI
+
+1. Click [Use this template](https://github.com/irthemis/python-template/generate)
 2. Clone your new repository
-3. Update `name` and `description` in `pyproject.toml`
-4. Run `uv sync` to create the virtual environment and install dependencies
-5. Start building
+
+### After creating
+
+1. Update `name` and `description` in `pyproject.toml`
+2. Run `uv sync` to create the virtual environment and install dependencies
+3. Start building
 
 ## Development
 
